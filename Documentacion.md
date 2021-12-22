@@ -55,3 +55,5 @@ Se han realizado pruebas con listas de 1000 ítems y la performance es, ¿Cómo 
 # 11. Accediendo al listado de ítems:
 Puede acceder al listado de ítems mediante una referencia al componente y luego accediendo a su propiedad “**Items**” para determinar cuál está marcado y cual no. Otra manera es suscribirse utilizar el evento “**OnCheckChange**” ya visto en este documento.
 
+![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Accediendo%20al%20listado%20de%20items.png)
+
