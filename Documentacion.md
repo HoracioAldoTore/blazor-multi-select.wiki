@@ -20,3 +20,5 @@ Las propiedades que inician con el prefijo “**Visible**”, nos permiten ocult
 
 # 6. Evento OnCheckChange: 
 El evento se dispara cada vez que un ítem es marcado o desmarcado. El siguiente código muestra un método de atención al evento “OnCheckChange”, que recibe como parámetro el ítem que ha cambiado de estado.
+![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Evento%20OnCheckChange.png)
+
