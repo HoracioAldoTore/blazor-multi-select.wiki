@@ -47,4 +47,6 @@ c) **Checked**: Muestra los ítems marcados primero y los no marcados después.
 
 d) **Nothing**: No ordena, respetando de esta manera el orden natural o predefinido en la lista de ítems.
 
+![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Order%20By.png)
+
 
