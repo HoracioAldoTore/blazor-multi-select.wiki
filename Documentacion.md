@@ -39,9 +39,12 @@ Podemos ver como el nombre de los archivos coinciden con los de las clases y del
 # 9. Order By: 
 Mediante una enumeración, la propiedad “OrderBy” nos permite darle un orden a los ítems de la lista. Siendo esta propiedad opcional y su valor por defecto “TOrderByTypes.Nothing”, sin orden. Pudiendo tomar alguno de los siguientes valores:
 
-a) Label: Ordena por la etiqueta o texto que ve el usuario.
-b) Value: Ordena por el valor, no es visto por el usuario.
-c) Checked: Muestra los ítems marcados primero y los no marcados después.
-d) Nothing: No ordena, respetando de esta manera el orden natural o predefinido en la lista de ítems.
+a) **Label**: Ordena por la etiqueta o texto que ve el usuario.
+
+b) **Value**: Ordena por el valor, no es visto por el usuario.
+
+c) **Checked**: Muestra los ítems marcados primero y los no marcados después.
+
+d) **Nothing**: No ordena, respetando de esta manera el orden natural o predefinido en la lista de ítems.
 
 
