@@ -49,4 +49,9 @@ d) **Nothing**: No ordena, respetando de esta manera el orden natural o predefin
 
 ![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Order%20By.png)
 
+# 10. Cantidad de ítems:
+Se han realizado pruebas con listas de 1000 ítems y la performance es, ¿Cómo decirlo?, hunamente usable, en cuanto a los tiempos de respuesta de la carga inicial y de las búsquedas, aunque estos tiempos dependerán de la potencia de la maquina sobre la que se esté ejecutando el código.
+
+# 11. Accediendo al listado de ítems:
+Puede acceder al listado de ítems mediante una referencia al componente y luego accediendo a su propiedad “**Items**” para determinar cuál está marcado y cual no. Otra manera es suscribirse utilizar el evento “**OnCheckChange**” ya visto en este documento.
 
