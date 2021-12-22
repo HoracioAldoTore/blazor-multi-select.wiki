@@ -5,7 +5,7 @@ El componente se ha diseñado con tecnología Blazor, para ser utilizado en apli
 En caso de no establecerse las propiedades, el componente “TMultiSelectTore” las inicializara con valores por defecto (default values).
 ![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/UsoBasico.png)
 
-#3. Lista de ítems: 
+# 3. Lista de ítems:
 La propiedad “Items” nos permite establecer la lista que el componente debe manejar. Podemos ver que el “Volvo” está marcado ya que la propiedad “Checked” así lo indica.
 
 
