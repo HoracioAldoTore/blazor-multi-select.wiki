@@ -10,5 +10,6 @@ La propiedad “Items” nos permite establecer la lista que el componente debe 
 
 ![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Lista%20de%20items.png)
 
-#4. Propiedades:
+# 4. Propiedades:
 La siguiente imagen presenta algunas de las propiedades y su correspondiente impacto en el componente. 
+![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Propiedades.png)
