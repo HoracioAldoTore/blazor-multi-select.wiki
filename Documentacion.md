@@ -8,3 +8,4 @@ En caso de no establecerse las propiedades, el componente “TMultiSelectTore”
 #3. Lista de ítems: 
 La propiedad “Items” nos permite establecer la lista que el componente debe manejar. Podemos ver que el “Volvo” está marcado ya que la propiedad “Checked” así lo indica.
 
+
