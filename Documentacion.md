@@ -26,3 +26,5 @@ El evento se dispara cada vez que un ítem es marcado o desmarcado. El siguiente
 
 ![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Evento%20OnCheckChange.png)
 
+# 7. Archivos: 
+El componente consta de tres archivos de código, “**TItem.cs**”, “**TMultiSelectTore.razor**” y “**TOrderByTypes.cs**” que se encuentran en el directorio “**ComponentMultiSelectTore**”. En al archivo “Pages\Index.razor”, encontrara un ejemplo de uso del componente embebido dentro de una página con sus propiedades y eventos. Puede el desarrollador estudiar el código, modificarlo y mejorarlo ya que el mismo se encuentra abierto (Open Source).
