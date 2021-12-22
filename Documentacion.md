@@ -13,3 +13,7 @@ La propiedad “Items” nos permite establecer la lista que el componente debe 
 # 4. Propiedades:
 La siguiente imagen presenta algunas de las propiedades y su correspondiente impacto en el componente. 
 ![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Propiedades.png)
+
+# 5. Visibilidad y ocultamiento:
+Las propiedades que inician con el prefijo “**Visible**”, nos permiten ocultar funcionalidad no deseada. El ejemplo siguiente muestra la propiedad “**VisibleSearch**” establecida como verdadero, razón por la cual el comportamiento de búsqueda de ítems por parte de su texto, es otorgado al componente. En contraposición a las propiedades “**VisibleViewOnlyChecked**="false"” y “**VisibleCheckAll**="false"”, que desactivan la funcionalidad  de filtro por ítems marcados y el marcado automático de todos los ítems, respectivamente.
+![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Visibilidad%20y%20ocultamiento.png)
