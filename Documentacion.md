@@ -31,3 +31,5 @@ El componente consta de tres archivos de código, “**TItem.cs**”, “**TMult
 
 ![](https://github.com/HoracioAldoTore/blazor-multi-select/blob/main/MultiSelect/ImageDocumentation/Archivos.png)
 
+# 8. Relación entre los archivos y el código:
+Podemos ver como el nombre de los archivos coinciden con los de las clases y del propio componente.
